@@ -1,0 +1,32 @@
+# Local builds and tools
+/dist/
+/node_modules/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+
+# Local configuration and credentials
+.env
+.env.*
+*.env
+.npmrc
+.netrc
+.git-credentials
+.aws/
+.wrangler/
+.dev.vars*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+service-account*.json

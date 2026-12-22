@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070e19" />
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
+
+    <title>میلاد مقدم — دانشجوی مهندسی برق</title>
+    <meta
+      name="description"
+      content="ترم سوم را در دانشگاه شیراز می‌گذرانم. کنار درس، وب‌سایت می‌سازم و بازی طراحی می‌کنم."
+    />
+    <meta name="author" content="میلاد مقدم" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="میلاد مقدم — دانشجوی مهندسی برق" />
+    <meta
+      property="og:description"
+      content="ترم سوم را در دانشگاه شیراز می‌گذرانم. کنار درس، وب‌سایت می‌سازم و بازی طراحی می‌کنم."
+    />
+    <link rel="canonical" href="https://milad-moghadam.ir/fa/" />
+    <meta property="og:url" content="https://milad-moghadam.ir/fa/" />
+    <meta property="og:image" content="https://milad-moghadam.ir/assets/social.png" />
+    <meta property="og:image:alt" content="مدل سه‌بعدی پردازندهٔ EA با پایه‌های مسی و مسیرهای نورانی" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" hreflang="en" href="../index.html" />
+    <link rel="alternate" hreflang="fa" href="../fa/index.html" />
+    <link rel="alternate" hreflang="x-default" href="../index.html" />
+
+    <link rel="stylesheet" href="../assets/style.css" />
+    <script defer src="../assets/script.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">پرش به محتوای اصلی</a>
+    <div class="spot" aria-hidden="true"></div>
+
+    <!-- Main navigation -->
+    <header>
+      <div class="shell bar">
+        <a href="#home" aria-label="میلاد مقدم — خانه" aria-current="location" class="logo">
+          <img src="../assets/mark.svg" alt="" width="58" height="40" />
+        </a>
+        <button
+          class="hamburger"
+          aria-controls="navigation"
+          aria-expanded="false"
+          aria-label="باز کردن منو"
+          data-close="بستن منو"
+        >
+          <svg class="lucide lucide-menu" width="24" height="24" aria-hidden="true"><use href="#icon-menu"></use></svg>
+          <svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg>
+        </button>
+        <nav id="navigation" aria-label="منوی اصلی">
+          <a href="#about">دربارهٔ من</a>
+          <a href="#experience">سوابق</a>
+          <a href="#projects">پروژه‌ها</a>
+          <a href="#skills">مهارت‌ها</a>
+          <a href="#resume">رزومه</a>
+        </nav>
+        <a class="language" lang="en" hreflang="en" href="../index.html" aria-label="View in English"><svg class="lucide lucide-earth lucide-globe-2" width="17" height="17" aria-hidden="true"><use href="#icon-earth"></use></svg><span>English</span></a>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+
+      <!-- Introduction -->
+      <section class="hero shell" id="home" aria-labelledby="identity">
+        <div class="intro">
+          <p class="greeting">سلام، خوش آمدید</p>
+          <h1 id="identity">میلاد مقدم<span aria-hidden="true">.</span></h1>
+          <p class="title">دانشجوی مهندسی برق</p>
+          <p class="summary">
+            ترم سوم را در دانشگاه شیراز می‌گذرانم. کنار درس، وب‌سایت می‌سازم و بازی طراحی می‌کنم.
+          </p>
+          <div class="actions">
+            <a class="action primary" href="#projects">
+              مشاهدهٔ پروژه‌ها
+              <svg class="lucide lucide-arrow-down" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+            </a>
+            <a class="action secondary" href="../resume-fa.pdf" download>
+              <svg class="lucide lucide-download" width="18" height="18" aria-hidden="true"><use href="#icon-download"></use></svg>
+              دانلود رزومه
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive EA processor -->
+        <div class="lab" data-layer="-1">
+          <button
+            class="electric"
+            type="button"
+            aria-label="کاوش در لایه‌ها"
+            aria-expanded="false"
+            aria-controls="chip-guide"
+            aria-describedby="chip-description rotate-help"
+            data-choose="یکی از لایه‌های پردازنده را انتخاب کنید یا با فشردن این دکمه به لایهٔ بعدی بروید"
+          >
+            <span class="chip-view" aria-hidden="true"><canvas class="chip"></canvas></span>
+            <span class="inspect-prompt" aria-hidden="true">
+              <svg class="lucide lucide-layers lucide-layers-3" width="17" height="17" aria-hidden="true"><use href="#icon-layers"></use></svg>
+              کاوش در لایه‌ها
+              <svg class="lucide lucide-chevron-right" width="14" height="14" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+            </span>
+          </button>
+          <span class="sr-only" id="chip-description">مدل تعاملی پردازندهٔ EA.</span>
+          <span class="sr-only" id="rotate-help">
+            برای چرخاندن تراشه، آن را بکشید یا از کلیدهای جهت‌نما استفاده کنید. کلید Home نما را به حالت اول
+            برمی‌گرداند.
+          </span>
+          <div id="chip-guide" hidden>
+            <button type="button" class="chip-close" aria-label="بستن نمای لایه‌ها"><svg class="lucide lucide-x" width="19" height="19" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+            <div class="chip-notes">
+              <div class="chip-layers" role="group" aria-label="لایه‌های پردازنده">
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  data-note="درپوش فلزی گرمای تراشهٔ سیلیکونی را در سطح بزرگ‌تری پخش می‌کند."
+                >
+                  پخش‌کنندهٔ گرما
+                </button>
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  data-note="ترانزیستورهای روی تراشه سیگنال‌ها را پردازش و دستورها را اجرا می‌کنند."
+                >
+                  تراشهٔ سیلیکونی
+                </button>
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  data-note="مسیرهای مسی، توان و سیگنال را بین تراشه و قطعات دیگر منتقل می‌کنند."
+                >
+                  برد مدار چاپی
+                </button>
+              </div>
+              <p role="status" aria-atomic="true"></p>
+            </div>
+          </div>
+        </div>
+        <button class="sound" aria-pressed="false" data-on="صدا روشن">
+          <span class="bars" aria-hidden="true">
+            <i style="height: 6px; animation-delay: 0s"></i>
+            <i style="height: 14px; animation-delay: -0.17s"></i>
+            <i style="height: 20px; animation-delay: -0.34s"></i>
+            <i style="height: 10px; animation-delay: -0.51s"></i>
+            <i style="height: 16px; animation-delay: -0.68s"></i>
+            <i style="height: 6px; animation-delay: -0.85s"></i>
+          </span>
+          <span class="sound-label">صدا خاموش</span>
+        </button>
+        <a
+          href="../projects/the-last-night.mp4"
+          class="game-shortcut"
+          aria-label="تماشای بازی · آخرین شب"
+          aria-haspopup="dialog"
+          data-preview="the-last-night"
+        >
+          <svg class="lucide lucide-play" width="14" height="14" aria-hidden="true"><use href="#icon-play"></use></svg>
+          <span>آخرین شب</span>
+        </a>
+        <a class="scroll" href="#about" aria-label="پایین‌تر بروید"><svg class="lucide lucide-arrow-down" width="20" height="20" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></a>
+      </section>
+      <div class="content">
+
+        <!-- About -->
+        <section id="about" class="chapter reveal" aria-labelledby="about-heading">
+          <h2 id="about-heading" tabindex="-1">
+            <span aria-hidden="true">۰۱</span>
+            دربارهٔ من
+          </h2>
+          <div class="bio">
+            <div>
+              <p>
+                با دوستم آرش وب‌سایت می‌سازم. از فروشگاه کیف و کفش در شیراز تا فروشگاه قطعات کامپیوتر که
+                می‌شود قیمت را در آن با ارقام فارسی یا انگلیسی وارد کرد.
+              </p>
+              <p>
+                بازی‌ام «آخرین شب» از یک شب یلدا در خانهٔ مادربزرگ شروع می‌شود. از نقش فرش، کاشی‌های حیاط و
+                شیشه‌های رنگی ارسی معماهایی ساخته‌ام که تا طلوع آفتاب همراه بازیکن‌اند.
+              </p>
+            </div>
+            <svg class="trace-art" viewBox="0 0 310 230" aria-hidden="true">
+              <defs>
+                <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+                  <circle cx="7" cy="7" r=".9" fill="#355373"></circle>
+                </pattern>
+              </defs>
+              <rect width="310" height="230" fill="url(#dots)"></rect>
+              <g transform="rotate(0 155 115)" fill="none" stroke="#326589" stroke-width="1.5">
+                <g>
+                  <path d="M15 62H55L87 94H115"></path>
+                  <path class="signal" d="M15 62H55L87 94H115" style="animation-delay: 0s"></path>
+                  <circle cx="15" cy="62" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M42 35H70L115 80"></path>
+                  <path class="signal" d="M42 35H70L115 80" style="animation-delay: -0.74s"></path>
+                  <circle cx="42" cy="35" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M15 116H115"></path>
+                  <path class="signal" d="M15 116H115" style="animation-delay: -1.48s"></path>
+                  <circle cx="15" cy="116" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M67 189V162L93 136H115"></path>
+                  <path
+                    class="signal"
+                    d="M67 189V162L93 136H115"
+                    style="animation-delay: -2.2199999999999998s"
+                  ></path>
+                  <circle cx="67" cy="189" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M32 173L78 127H115"></path>
+                  <path class="signal" d="M32 173L78 127H115" style="animation-delay: -2.96s"></path>
+                  <circle cx="32" cy="173" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M135 75V37"></path>
+                  <path class="signal" d="M135 75V37" style="animation-delay: -3.7s"></path>
+                  <circle cx="135" cy="37" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M155 75V50L181 24"></path>
+                  <path
+                    class="signal"
+                    d="M155 75V50L181 24"
+                    style="animation-delay: -4.4399999999999995s"
+                  ></path>
+                  <circle cx="181" cy="24" r="3" fill="#081831"></circle>
+                </g>
+              </g>
+              <g transform="rotate(180 155 115)" fill="none" stroke="#326589" stroke-width="1.5">
+                <g>
+                  <path d="M15 62H55L87 94H115"></path>
+                  <path class="signal" d="M15 62H55L87 94H115" style="animation-delay: 0s"></path>
+                  <circle cx="15" cy="62" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M42 35H70L115 80"></path>
+                  <path class="signal" d="M42 35H70L115 80" style="animation-delay: -0.74s"></path>
+                  <circle cx="42" cy="35" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M15 116H115"></path>
+                  <path class="signal" d="M15 116H115" style="animation-delay: -1.48s"></path>
+                  <circle cx="15" cy="116" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M67 189V162L93 136H115"></path>
+                  <path
+                    class="signal"
+                    d="M67 189V162L93 136H115"
+                    style="animation-delay: -2.2199999999999998s"
+                  ></path>
+                  <circle cx="67" cy="189" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M32 173L78 127H115"></path>
+                  <path class="signal" d="M32 173L78 127H115" style="animation-delay: -2.96s"></path>
+                  <circle cx="32" cy="173" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M135 75V37"></path>
+                  <path class="signal" d="M135 75V37" style="animation-delay: -3.7s"></path>
+                  <circle cx="135" cy="37" r="3" fill="#081831"></circle>
+                </g>
+                <g>
+                  <path d="M155 75V50L181 24"></path>
+                  <path
+                    class="signal"
+                    d="M155 75V50L181 24"
+                    style="animation-delay: -4.4399999999999995s"
+                  ></path>
+                  <circle cx="181" cy="24" r="3" fill="#081831"></circle>
+                </g>
+              </g>
+              <rect x="114" y="74" width="82" height="82" rx="8" stroke="#377596" fill="#09162a"></rect>
+              <rect x="122" y="82" width="66" height="66" rx="5" stroke="#37506b" fill="#101f38"></rect>
+              <path d="m163 93-23 26h13l-6 18 23-26h-13z" fill="#5eead4"></path>
+            </svg>
+          </div>
+        </section>
+
+        <!-- Experience and education -->
+        <section id="experience" class="chapter reveal" aria-labelledby="experience-heading">
+          <h2 id="experience-heading" tabindex="-1">
+            <span aria-hidden="true">۰۲</span>
+            سوابق کاری و تحصیلی
+          </h2>
+          <ol class="timeline">
+            <li>
+              <div class="period">
+                <span class="eyebrow">تحصیلات</span>
+                ترم سوم
+              </div>
+              <div>
+                <h3>
+                  مهندسی برق
+                  <span>· دانشگاه شیراز</span>
+                </h3>
+                <p>دانشجوی ترم سوم مهندسی برق هستم و در کنار درس، روی پروژه‌های وب و ساخت بازی کار می‌کنم.</p>
+              </div>
+            </li>
+            <li>
+              <div class="period">
+                <span class="eyebrow">توسعهٔ وب</span>
+                پنج وب‌سایت
+              </div>
+              <div>
+                <h3>
+                  توسعه‌دهندهٔ وب
+                  <span>
+                    · با همکاری
+                    <a class="collaborator" href="https://arashfooladi.ir/" target="_blank" rel="noreferrer">
+                      آرش فولادی
+                      <svg class="lucide lucide-arrow-up-right" width="15" height="15" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                    </a>
+                  </span>
+                </h3>
+                <p>
+                  برای فروش کیف و کفش، پوشاک، قطعات کامپیوتر و محصولات داروخانه چهار فروشگاه اینترنتی ساختیم.
+                  منوها و فهرست پزشکان کلینیک سپهر را هم بهبود دادیم.
+                </p>
+                <ul class="tags">
+                  <li dir="auto">WordPress</li>
+                  <li dir="auto">WooCommerce</li>
+                  <li dir="auto">Elementor</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="period">
+                <span class="eyebrow">بازی‌سازی</span>
+                پروژهٔ شخصی
+              </div>
+              <div>
+                <h3>
+                  سازندهٔ بازی
+                  <span>· آخرین شب</span>
+                </h3>
+                <p>
+                  یک بازی معمایی کوتاه با الهام از شب یلدا برای ویندوز ساختم که زیرنویس فارسی و انگلیسی دارد.
+                </p>
+                <ul class="tags">
+                  <li dir="auto">Unity</li>
+                  <li dir="auto">C#</li>
+                  <li dir="auto">Blender</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Selected projects -->
+        <section id="projects" class="chapter reveal" aria-labelledby="projects-heading">
+          <h2 id="projects-heading" tabindex="-1">
+            <span aria-hidden="true">۰۳</span>
+            پروژه‌های منتخب
+          </h2>
+
+          <!-- The Last Night · gameplay and Windows download -->
+          <article class="featured">
+            <a
+              href="../projects/the-last-night.mp4"
+              class="preview"
+              aria-haspopup="dialog"
+              data-preview="the-last-night"
+            >
+              <img src="../projects/the-last-night-yalda.webp" alt="" loading="lazy" decoding="async" />
+              <span class="watch">
+                <span class="play-icon"><svg class="lucide lucide-play" width="17" height="17" aria-hidden="true"><use href="#icon-play"></use></svg></span>
+                تماشای بازی
+                <bdi dir="ltr">۰:۳۰</bdi>
+                <span class="sr-only">· آخرین شب</span>
+              </span>
+            </a>
+            <div>
+              <div class="eyebrow">
+                <svg class="lucide lucide-gamepad-2" width="19" height="19" aria-hidden="true"><use href="#icon-gamepad-2"></use></svg>
+                بازی داستانی و معمایی
+              </div>
+              <h3>
+                <a href="../projects/the-last-night.mp4" aria-haspopup="dialog" data-preview="the-last-night">
+                  آخرین شب
+                  <svg class="lucide lucide-arrow-up-right" width="21" height="21" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+              </h3>
+              <p>
+                شب یلدا را در خانهٔ مادربزرگ بگذرانید، فال حافظ بگیرید، کاشی‌های حیاط را بچرخانید و پیش از
+                سپیده‌دم نور را از شیشه‌های رنگی ارسی عبور دهید.
+              </p>
+              <ul class="tags">
+                <li dir="auto">Unity</li>
+                <li dir="auto">C#</li>
+                <li dir="auto">Blender</li>
+              </ul>
+              <div class="project-links">
+                <div class="download-game">
+                  <a class="download-button" href="../downloads/the-last-night-windows.zip" download>
+                    <svg class="lucide lucide-download" width="17" height="17" aria-hidden="true"><use href="#icon-download"></use></svg>
+                    دانلود بازی
+                  </a>
+                  <span>
+                    ویندوز ۶۴ بیتی ·
+                    <bdi>۵۵٫۸ مگابایت</bdi>
+                    · ZIP
+                  </span>
+                </div>
+              </div>
+            </div>
+          </article>
+          <div class="web-work">
+            <h3>پروژه‌های مشترک وب</h3>
+            <p>
+              ساخت چهار فروشگاه و بهبود سایت یک کلینیک با همکاری
+              <a class="collaborator" href="https://arashfooladi.ir/" target="_blank" rel="noreferrer">
+                آرش فولادی
+                <svg class="lucide lucide-arrow-up-right" width="15" height="15" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+              </a>
+            </p>
+            <div class="site-viewer">
+              <div class="site-list" role="group" aria-label="انتخاب وب‌سایت برای پیش‌نمایش"></div>
+              <div id="site-preview" aria-live="polite" aria-atomic="true" data-label="تصاویر سایت"></div>
+            </div>
+
+            <!-- Website projects · duplicate an article to add a site. Each data-preview value must be unique. -->
+            <div class="compact-sites">
+              <article>
+                <a
+                  href="../projects/gandishiraz.jpg"
+                  class="site-row"
+                  aria-haspopup="dialog"
+                  data-preview="gandi-shiraz"
+                  data-mobile="../projects/gandishiraz-mobile.jpg"
+                  data-credit="ساخت با همکاری"
+                  data-tools="WordPress, WooCommerce"
+                >
+                  <img
+                    alt=""
+                    src="../projects/gandishiraz.jpg"
+                    loading="lazy"
+                    decoding="async"
+                    data-alt="صفحهٔ اصلی گاندی شیراز با عکس کفش مشکی و دسته‌بندی کیف و کفش"
+                  />
+                  <span>
+                    <strong>گاندی شیراز</strong>
+                    <small>فروشگاه کیف و کفش</small>
+                  </span>
+                  <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+                </a>
+                <div class="static-links">
+                  <p>
+                    در فروشگاه اینترنتی گاندی شیراز می‌توان بین مدل‌های کیف و کفش جست‌وجو کرد و رنگ‌ها و
+                    اندازه‌های موجود را کنار عکس هر محصول دید.
+                  </p>
+                  <a class="text-link" href="https://gandishiraz.ir/" target="_blank" rel="noreferrer">
+                    مشاهدهٔ سایت
+                    <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                  </a>
+                </div>
+              </article>
+              <article>
+                <a
+                  href="../projects/daruham.jpg"
+                  class="site-row"
+                  aria-haspopup="dialog"
+                  data-preview="daruham"
+                  data-mobile="../projects/daruham-mobile.jpg"
+                  data-credit="ساخت با همکاری"
+                  data-tools="WordPress, WooCommerce"
+                >
+                  <img
+                    alt=""
+                    src="../projects/daruham.jpg"
+                    loading="lazy"
+                    decoding="async"
+                    data-alt="صفحهٔ داروخانهٔ داروهام با دسته‌بندی محصولات و گزینه‌های رزرو نوبت و ارسال نسخه"
+                  />
+                  <span>
+                    <strong>داروهام</strong>
+                    <small>داروخانهٔ آنلاین</small>
+                  </span>
+                  <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+                </a>
+                <div class="static-links">
+                  <p>
+                    در سایت داروهام، کاربران در کنار خرید محصولات سلامت و زیبایی می‌توانند نسخهٔ خود را برای
+                    داروخانه بفرستند و نوبت پزشک بگیرند.
+                  </p>
+                  <a class="text-link" href="https://daruham.com/" target="_blank" rel="noreferrer">
+                    مشاهدهٔ سایت
+                    <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                  </a>
+                </div>
+              </article>
+              <article>
+                <a
+                  href="../projects/computermelli.webp"
+                  class="site-row"
+                  aria-haspopup="dialog"
+                  data-preview="computer-melli"
+                  data-mobile="../projects/computermelli-mobile.webp"
+                  data-credit="ساخت با همکاری"
+                  data-tools="WordPress, WooCommerce"
+                  data-original="https://computermelli.com/"
+                >
+                  <img
+                    alt=""
+                    src="../projects/computermelli.webp"
+                    loading="lazy"
+                    decoding="async"
+                    data-alt="فروشگاه کامپیوتر ملی با تصویر رایانهٔ گیمینگ، دسته‌بندی قطعات و پیشنهاد ویژه"
+                  />
+                  <span>
+                    <strong>کامپیوتر ملی</strong>
+                    <small>فروشگاه قطعات کامپیوتر</small>
+                  </span>
+                  <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+                </a>
+                <div class="static-links">
+                  <p>
+                    کاربران فروشگاه کامپیوتر ملی می‌توانند محدودهٔ قیمت را با ارقام فارسی یا انگلیسی وارد کنند
+                    و مشخصات قطعات را پیش از خرید ببینند.
+                  </p>
+                  <a
+                    class="text-link"
+                    href="https://bamfa.ir/computermelli/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    تصاویر از بامفا
+                    <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                  </a>
+                </div>
+              </article>
+              <article>
+                <a
+                  href="../projects/cactoos-shop.jpg"
+                  class="site-row"
+                  aria-haspopup="dialog"
+                  data-preview="cactoos"
+                  data-mobile="../projects/cactoos-shop-mobile.jpg"
+                  data-credit="ساخت با همکاری"
+                  data-tools="WordPress, WooCommerce"
+                >
+                  <img
+                    alt=""
+                    src="../projects/cactoos-shop.jpg"
+                    loading="lazy"
+                    decoding="async"
+                    data-alt="صفحهٔ فروشگاه پوشاک کاکتوس با تصاویر تازه‌ترین مجموعه"
+                  />
+                  <span>
+                    <strong>کاکتوس</strong>
+                    <small>فروشگاه پوشاک</small>
+                  </span>
+                  <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+                </a>
+                <div class="static-links">
+                  <p>
+                    فروشگاه آنلاین پوشاک زنانهٔ کاکتوس اهواز. عکس‌های مجموعه در دسکتاپ کنار هم قرار می‌گیرند و
+                    در موبایل هر مدل قاب جداگانه‌ای دارد.
+                  </p>
+                  <a class="text-link" href="https://cactoos-shop.ir/" target="_blank" rel="noreferrer">
+                    مشاهدهٔ سایت
+                    <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                  </a>
+                </div>
+              </article>
+              <article>
+                <a
+                  href="../projects/sepehrclinic.jpg"
+                  class="site-row"
+                  aria-haspopup="dialog"
+                  data-preview="sepehr-clinic"
+                  data-mobile="../projects/sepehrclinic-mobile.jpg"
+                  data-credit="بهبود با همکاری"
+                  data-tools="WordPress, Elementor, CSS"
+                >
+                  <img
+                    alt=""
+                    src="../projects/sepehrclinic.jpg"
+                    loading="lazy"
+                    decoding="async"
+                    data-alt="صفحهٔ کلینیک سپهر با فهرست تخصص‌ها، نوبت‌دهی و جواب‌دهی آنلاین"
+                  />
+                  <span>
+                    <strong>کلینیک سپهر</strong>
+                    <small>بهبود وب‌سایت</small>
+                  </span>
+                  <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+                </a>
+                <div class="static-links">
+                  <p>
+                    وب‌سایت فعلی کلینیک سپهر را بهبود دادیم. سربرگ، پابرگ و منوی موبایل را بازسازی کردیم و
+                    فهرست پزشکان را به‌روز کردیم.
+                  </p>
+                  <a class="text-link" href="https://sepehrclinic.ir/" target="_blank" rel="noreferrer">
+                    مشاهدهٔ سایت
+                    <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills and tools -->
+        <section id="skills" class="chapter reveal" aria-labelledby="skills-heading">
+          <h2 id="skills-heading" tabindex="-1">
+            <span aria-hidden="true">۰۴</span>
+            مهارت‌ها و ابزارها
+          </h2>
+          <div class="skill">
+            <h3>
+              <svg class="lucide lucide-cpu" width="24" height="24" aria-hidden="true"><use href="#icon-cpu"></use></svg>
+              رشتهٔ تحصیلی
+            </h3>
+            <ul>
+              <li dir="auto">مهندسی برق</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>
+              <svg class="lucide lucide-braces lucide-curly-braces" width="24" height="24" aria-hidden="true"><use href="#icon-braces"></use></svg>
+              توسعهٔ وب
+            </h3>
+            <ul>
+              <li dir="auto">WordPress</li>
+              <li dir="auto">WooCommerce</li>
+              <li dir="auto">Elementor</li>
+              <li dir="auto">طراحی واکنش‌گرا</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>
+              <svg class="lucide lucide-gamepad-2" width="24" height="24" aria-hidden="true"><use href="#icon-gamepad-2"></use></svg>
+              بازی‌سازی
+            </h3>
+            <ul>
+              <li dir="auto">Unity</li>
+              <li dir="auto">C#</li>
+              <li dir="auto">Blender</li>
+              <li dir="auto">طراحی معما</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Résumé · PDF and page preview -->
+        <section id="resume" class="chapter reveal" aria-labelledby="resume-heading">
+          <h2 id="resume-heading" tabindex="-1">
+            <span aria-hidden="true">۰۵</span>
+            رزومه
+          </h2>
+          <div class="resume-block">
+            <div>
+              <h3>میلاد مقدم</h3>
+              <p>دانشجوی مهندسی برق</p>
+              <div class="actions">
+                <a class="action secondary" href="../resume-fa.pdf" download>
+                  <svg class="lucide lucide-download" width="18" height="18" aria-hidden="true"><use href="#icon-download"></use></svg>
+                  دانلود رزومه
+                </a>
+                <button class="text-link">
+                  پیش‌نمایش رزومه
+                  <svg class="lucide lucide-arrow-up-right" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+                </button>
+              </div>
+            </div>
+            <button class="paper" aria-label="پیش‌نمایش رزومه">
+              <img src="../assets/resume-fa.png" loading="lazy" decoding="async" alt="" />
+            </button>
+          </div>
+          <dialog class="pdf-dialog" aria-label="پیش‌نمایش رزومه" data-open="باز کردن رزومه">
+            <div class="modal-top">
+              <a href="../resume-fa.pdf" target="_blank" rel="noreferrer">
+                باز کردن فایل پی‌دی‌اف
+                <svg class="lucide lucide-arrow-up-right" width="17" height="17" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+              </a>
+              <button aria-label="بستن پیش‌نمایش"><svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+            </div>
+            <a class="pdf-image" href="../resume-fa.pdf" target="_blank" rel="noreferrer">
+              <img src="../assets/resume-fa.png" loading="lazy" alt="باز کردن فایل پی‌دی‌اف · میلاد مقدم" />
+            </a>
+          </dialog>
+        </section>
+      </div>
+
+      <!-- Footer -->
+      <footer class="shell">
+        <small>
+          ©
+          <bdi>۲۰۲۶</bdi>
+          میلاد مقدم
+        </small>
+        <button aria-label="ایجاد جرقه" class="spark"><svg class="lucide lucide-zap" width="19" height="19" aria-hidden="true"><use href="#icon-zap"></use></svg></button>
+        <a href="#home">
+          بازگشت به بالا
+          <svg class="lucide lucide-arrow-up" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+        </a>
+      </footer>
+    </main>
+
+    <!-- Project viewer -->
+    <dialog class="project-dialog" aria-labelledby="project-title">
+      <div class="modal-top">
+        <h3 id="project-title" aria-live="polite"></h3>
+        <button aria-label="بستن پیش‌نمایش"><svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+      </div>
+      <div class="demo-footer">
+        <button class="copy-project text-link" data-copied="لینک کپی شد">
+          <svg class="lucide lucide-link-horizontal lucide-link-2" width="18" height="18" aria-hidden="true"><use href="#icon-link-horizontal"></use></svg>
+          <span role="status">کپی لینک پروژه</span>
+        </button>
+        <input class="manual-link" aria-label="کپی لینک پروژه" dir="ltr" readonly hidden />
+        <div class="demo-pager">
+          <button aria-label="پروژهٔ قبلی" title="پروژهٔ قبلی"><svg class="lucide lucide-arrow-left" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left"></use></svg></button>
+          <bdi dir="ltr"></bdi>
+          <button aria-label="پروژهٔ بعدی" title="پروژهٔ بعدی"><svg class="lucide lucide-arrow-right" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></button>
+        </div>
+      </div>
+    </dialog>
+    <template id="checked-icon"><svg class="lucide lucide-check" width="17" height="17" aria-hidden="true"><use href="#icon-check"></use></svg></template>
+    <template id="preview-card">
+      <article class="site-display">
+        <a class="preview" aria-haspopup="dialog">
+          <span class="expand"><svg class="lucide lucide-expand" width="18" height="18" aria-hidden="true"><use href="#icon-expand"></use></svg></span>
+        </a>
+        <div class="site-links">
+          <h4>
+            <a class="text-link" aria-haspopup="dialog"><svg class="lucide lucide-expand" width="15" height="15" aria-hidden="true"><use href="#icon-expand"></use></svg></a>
+          </h4>
+        </div>
+        <p></p>
+      </article>
+    </template>
+
+    <!-- Game player and details -->
+    <template id="game-view">
+      <div class="game-video">
+        <div class="video-frame">
+          <video
+            playsinline
+            preload="none"
+            data-label="ویدیوی بازی"
+            poster="../projects/the-last-night.webp"
+            aria-description="آذین کنار مادربزرگ و سفرهٔ یلدا، زیر نور شمع و پنجرهٔ ارسی"
+          >
+            <track kind="captions" srclang="en" label="انگلیسی" />
+            <track kind="captions" srclang="fa" label="فارسی" />
+          </video>
+          <button class="video-cover"></button>
+        </div>
+        <p role="alert" hidden>
+          پخش ویدیو در این مرورگر ممکن نیست.
+          <a class="text-link">
+            باز کردن ویدیو
+            <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </p>
+      </div>
+      <div class="details">
+        <div class="eyebrow">سازندهٔ بازی</div>
+        <p>
+          در نقش آذین یا ماهان به خانهٔ مادربزرگ بروید. این بازی آفلاین با زیرنویس فارسی و انگلیسی در یک نوبت
+          حدود ۹ دقیقه‌ای به پایان می‌رسد.
+        </p>
+        <div class="project-links"></div>
+        <div class="install-note">
+          فایل ZIP را کامل استخراج کنید و فایل
+          <bdi dir="ltr">The Last Night.exe</bdi>
+          را اجرا کنید. همهٔ فایل‌ها و پوشه‌ها را کنار هم نگه دارید.
+        </div>
+      </div>
+    </template>
+
+    <!-- Website screenshots -->
+    <template id="site-view">
+      <div class="capture">
+        <div class="capture-bar">
+          <div role="group" aria-label="انتخاب نمای سایت">
+            <button aria-pressed="true">
+              <svg class="lucide lucide-monitor" width="16" height="16" aria-hidden="true"><use href="#icon-monitor"></use></svg>
+              دسکتاپ
+            </button>
+            <button aria-pressed="false">
+              <svg class="lucide lucide-smartphone" width="16" height="16" aria-hidden="true"><use href="#icon-smartphone"></use></svg>
+              موبایل
+            </button>
+          </div>
+          <a target="_blank" rel="noreferrer" title="اندازهٔ اصلی" aria-label="اندازهٔ اصلی"><svg class="lucide lucide-expand" width="17" height="17" aria-hidden="true"><use href="#icon-expand"></use></svg></a>
+        </div>
+        <a class="capture-image" target="_blank" rel="noreferrer" aria-label="اندازهٔ اصلی"></a>
+      </div>
+      <div class="details">
+        <div class="eyebrow"></div>
+        <p></p>
+        <ul class="tags"></ul>
+        <div class="project-links"></div>
+        <div class="original-site">
+          دامنهٔ اصلی
+          <a target="_blank" rel="noreferrer">
+            <bdi></bdi>
+            <svg class="lucide lucide-arrow-up-right" width="14" height="14" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </template>
+
+
+    <!-- Shared icons -->
+    <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+      <defs>
+        <symbol id="icon-menu" viewBox="0 0 24 24">
+          <path d="M4 5h16"></path>
+          <path d="M4 12h16"></path>
+          <path d="M4 19h16"></path>
+        </symbol>
+        <symbol id="icon-x" viewBox="0 0 24 24">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </symbol>
+        <symbol id="icon-earth" viewBox="0 0 24 24">
+          <path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"></path>
+          <path
+            d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"
+          ></path>
+          <path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"></path>
+          <circle cx="12" cy="12" r="10"></circle>
+        </symbol>
+        <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+          <path d="M12 5v14"></path>
+          <path d="m19 12-7 7-7-7"></path>
+        </symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24">
+          <path d="M12 15V3"></path>
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <path d="m7 10 5 5 5-5"></path>
+        </symbol>
+        <symbol id="icon-layers" viewBox="0 0 24 24">
+          <path
+            d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+          ></path>
+          <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path>
+          <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path>
+        </symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></symbol>
+        <symbol id="icon-play" viewBox="0 0 24 24">
+          <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
+        </symbol>
+        <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+          <path d="M7 7h10v10"></path>
+          <path d="M7 17 17 7"></path>
+        </symbol>
+        <symbol id="icon-gamepad-2" viewBox="0 0 24 24">
+          <line x1="6" x2="10" y1="11" y2="11"></line>
+          <line x1="8" x2="8" y1="9" y2="13"></line>
+          <line x1="15" x2="15.01" y1="12" y2="12"></line>
+          <line x1="18" x2="18.01" y1="10" y2="10"></line>
+          <path
+            d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5"
+          ></path>
+        </symbol>
+        <symbol id="icon-cpu" viewBox="0 0 24 24">
+          <path d="M12 20v2"></path>
+          <path d="M12 2v2"></path>
+          <path d="M17 20v2"></path>
+          <path d="M17 2v2"></path>
+          <path d="M2 12h2"></path>
+          <path d="M2 17h2"></path>
+          <path d="M2 7h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="M20 17h2"></path>
+          <path d="M20 7h2"></path>
+          <path d="M7 20v2"></path>
+          <path d="M7 2v2"></path>
+          <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+          <rect x="8" y="8" width="8" height="8" rx="1"></rect>
+        </symbol>
+        <symbol id="icon-braces" viewBox="0 0 24 24">
+          <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"></path>
+          <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path>
+        </symbol>
+        <symbol id="icon-zap" viewBox="0 0 24 24">
+          <path
+            d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"
+          ></path>
+        </symbol>
+        <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+          <path d="m5 12 7-7 7 7"></path>
+          <path d="M12 19V5"></path>
+        </symbol>
+        <symbol id="icon-link-horizontal" viewBox="0 0 24 24">
+          <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
+          <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
+          <line x1="8" x2="16" y1="12" y2="12"></line>
+        </symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+          <path d="m12 19-7-7 7-7"></path>
+          <path d="M19 12H5"></path>
+        </symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+        <symbol id="icon-expand" viewBox="0 0 24 24">
+          <path d="m15 15 6 6"></path>
+          <path d="m15 9 6-6"></path>
+          <path d="M21 16v5h-5"></path>
+          <path d="M21 8V3h-5"></path>
+          <path d="M3 16v5h5"></path>
+          <path d="m3 21 6-6"></path>
+          <path d="M3 8V3h5"></path>
+          <path d="M9 9 3 3"></path>
+        </symbol>
+        <symbol id="icon-monitor" viewBox="0 0 24 24">
+          <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+          <line x1="8" x2="16" y1="21" y2="21"></line>
+          <line x1="12" x2="12" y1="17" y2="21"></line>
+        </symbol>
+        <symbol id="icon-smartphone" viewBox="0 0 24 24">
+          <rect x="6" y="2" width="12" height="20" rx="2" ry="2"></rect>
+          <path d="M12 18h.01"></path>
+        </symbol>
+      </defs>
+    </svg>
+  </body>
+</html>
