@@ -2380,3 +2380,42 @@ header.open .hamburger .lucide-menu,
 header:not(.open) .hamburger .lucide-x {
   display: none !important;
 }
+
+/* Profile links follow the hero controls and mirror in Persian. */
+.site-row img {height:auto}
+.profiles, .channels, .channels a, .copy-handle { display:flex; align-items:center }
+.profiles a, .copy-handle {display:grid;place-items:center; width:42px;height:44px;color:#b8c8db}
+.profiles a:hover,.channels a:hover,.copy-handle:hover,.source:hover {color:var(--teal); transform:translateY(-2px)}
+.hero-profiles {position:absolute;inset-inline-start:146px;bottom:clamp(26px,5.7svh,70px)}
+.hero-profiles:before {content:'';height:19px;border-inline-start:1px solid #334661;margin-inline-end:11px}
+footer.shell {grid-template-columns:auto 1fr auto 1fr;gap:14px}
+.foot-profiles svg {width:17px}
+#contact h2 {margin-bottom:28px}
+.channels {gap:6px; flex-wrap:wrap; margin-block:18px 24px;position:relative}
+.channels a {min-height:46px;gap:10px;font-weight:550}
+.channels a svg,.copy-status {color:var(--teal)}
+.channels a:nth-child(2) {order:3;margin-inline-start:22px}
+.channels a:nth-child(2) bdi,.source {font-size:14px;color:#afbdd2}
+.copy-status {position:absolute;top:100%;font-size:13px}
+.source {display:inline-block;padding-block:9px}
+@media (min-width:861px) and (max-height:790px){.hero-profiles{bottom:22px}}
+@media (max-width:860px){.hero-profiles{bottom:21px}}
+@media (max-width:760px){
+ footer.shell{grid-template-columns:1fr auto 1fr; gap:0;padding:14px 0}
+ .foot-profiles{grid-row:2;grid-column:1/4;justify-content:center}
+ .channels a:nth-child(2){width:100%;margin-inline-start:0;flex-wrap:wrap}
+ .channels a:nth-child(2) bdi{font-size:12px}
+}
+@media(max-width:590px){
+ .game-shortcut span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .game-shortcut{width:37px;justify-content:center}
+ .hero-profiles{inset-inline-start:38px}
+ .hero-profiles:before{display:none}
+ .hero-profiles a {width:37px}
+ .hero-profiles svg{width:18px}
+}
+@media(max-width:370px){.channels a:nth-child(2){font-size:14px;gap:6px}}
+@media(prefers-reduced-motion:no-preference){
+ .electric[data-render="loading"] .chip-view {animation:breathe 4s ease-in-out infinite alternate}
+ @keyframes breathe {to{transform:translateY(-4px)}}
+}

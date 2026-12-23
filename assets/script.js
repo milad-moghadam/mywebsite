@@ -111,17 +111,22 @@
       buttons.forEach((el) => el.style.removeProperty('translate'))
     }
     function move() {
+      if (dirty) { positionButtons(); dirty = false }
       x += (px - x) * 0.12
       y += (py - y) * 0.12
       light.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)'
       raf = Math.abs(x - px) + Math.abs(y - py) > 0.6 ? requestAnimationFrame(move) : 0
     }
+    let dirty = false
     function onMove(e) {
       if (!motion.matches || e.pointerType === 'touch') return
+      dirty = true
       px = e.clientX
       py = e.clientY
       light.style.opacity = '1'
       if (!raf) raf = requestAnimationFrame(move)
+    }
+    function positionButtons() {
       const offsets = buttons.map((el) => {
         const rect = el.getBoundingClientRect()
         const dx = px - rect.left - rect.width / 2,
@@ -241,6 +246,7 @@
       buttons.forEach((b, i) => b.setAttribute('aria-pressed', i === index))
       const card = clone('#preview-card')
       const screenshot = item.image.cloneNode()
+      screenshot.removeAttribute('srcset')
       screenshot.alt = item.image.dataset.alt
       const photo = $('.preview', card)
       photo.prepend(screenshot)
@@ -742,12 +748,25 @@ For those who save us a place.
     }
     function wake() {
       if (visible && !covered && !document.hidden) {
-        if (!renderer) void load()
+        if (requested && !renderer) void load()
         previous = next = 0
         schedule()
       } else pause()
     }
     // A quick resize or section jump can queue both an exit and an entry.
+    // On touchscreens show the lightweight preview until the first interaction.
+    let requested = !compact.matches
+    if (!requested) {
+      markMode('loading')
+      const activate = () => {
+        if (requested) return
+        requested = true
+        wake()
+      }
+      for (const type of ['pointerdown', 'keydown', 'focusin'])
+        document.addEventListener(type, activate, { once: true, passive: true, signal: events.signal })
+      button.addEventListener('pointerenter', activate, listen)
+    }
     const screen = new IntersectionObserver((entries) => {
       visible = entries.at(-1).isIntersecting
       if (!visible) tiltX = tiltY = 0
@@ -923,6 +942,30 @@ For those who save us a place.
     source.start()
   }
 
+  function setupContact() {
+    const button = $('.copy-handle')
+    if (!button) return
+    const handle = $('.channels bdi')
+    const status = $('.copy-status')
+    let timer
+    button.hidden = false
+    button.addEventListener('click', async () => {
+      clearTimeout(timer)
+      try {
+        await navigator.clipboard.writeText(handle.textContent)
+        status.textContent = button.dataset.done
+      } catch {
+        const range = document.createRange()
+        range.selectNodeContents(handle)
+        const selection = window.getSelection()
+        selection.removeAllRanges()
+        selection.addRange(range)
+        status.textContent = button.dataset.manual
+      }
+      timer = setTimeout(() => { status.textContent = '' }, 3000)
+    })
+  }
+  setupContact()
   setupNavigation()
   setupResume()
   setupFooter()
