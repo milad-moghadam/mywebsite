@@ -6,7 +6,7 @@ process.chdir(fileURLToPath(new URL('../', import.meta.url)))
 
 // Keep build scripts, credentials and repository metadata outside the Pages artifact.
 const pages = ['index.html', 'fa/index.html']
-const files = new Set([...pages, 'resume.pdf', 'resume-fa.pdf', 'downloads/the-last-night-windows.zip'])
+const files = new Set([...pages, '404.html', 'sitemap.xml', 'robots.txt', 'resume.pdf', 'resume-fa.pdf'])
 for (const dir of ['assets', 'projects']) {
   for (const name of readdirSync(dir)) {
     if (/^[\w-]+\.(?:css|js|woff2|webp|png|jpe?g|svg|mp4)$/i.test(name) || name === 'licenses.txt') {
@@ -32,6 +32,14 @@ for (const page of pages) {
       checkReference(page, ref)
     }
   }
+}
+for (const page of pages) {
+  const html = readFileSync(page, 'utf8')
+  const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])
+  const profile = schema['@graph'].find(node => node['@type'] === 'ProfilePage')
+  if (!html.includes('rel="canonical" href="' + profile.url + '"')) throw Error('Canonical mismatch')
+  for (const [, ref] of html.matchAll(/srcset="([^" ]+)/g)) checkReference(page, ref)
+  checkReference('index.html', new URL(profile.image).pathname.slice(1))
 }
 const css = readFileSync('assets/style.css', 'utf8')
 for (const [, ref] of css.matchAll(/url\(\s*['"]?([^'"\s)]+)/g)) checkReference('assets/style.css', ref)
