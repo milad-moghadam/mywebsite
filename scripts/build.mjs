@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 process.chdir(fileURLToPath(new URL('../', import.meta.url)))
 
 // Keep build scripts, credentials and repository metadata outside the Pages artifact.
-const pages = ['index.html', 'fa/index.html']
+const pages = ['index.html', 'fa/index.html', 'en/index.html']
 const files = new Set([...pages, '404.html', 'sitemap.xml', 'robots.txt', 'resume.pdf', 'resume-fa.pdf'])
 for (const dir of ['assets', 'projects']) {
   for (const name of readdirSync(dir)) {
@@ -18,7 +18,9 @@ for (const dir of ['assets', 'projects']) {
 function checkReference(source, ref) {
   if (/^(?:[a-z]+:|\/\/)/i.test(ref)) return
   const path = ref.split(/[?#]/)[0]
-  const target = posix.join(posix.dirname(source), path)
+  const cleanPath = path.replace(/^\/+/, '')
+  let target = posix.join(posix.dirname(source), cleanPath)
+  if (!cleanPath || cleanPath.endsWith('/')) target = posix.join(target, 'index.html')
   if (!files.has(target)) throw new Error(`${source} references missing file ${ref}`)
 }
 

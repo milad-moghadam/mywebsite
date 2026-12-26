@@ -2394,6 +2394,13 @@ footer.shell {grid-template-columns:auto 1fr auto 1fr;gap:14px}
 .channels {gap:6px; flex-wrap:wrap; margin-block:18px 24px;position:relative}
 .channels a {min-height:46px;gap:10px;font-weight:550}
 .channels a svg,.copy-status {color:var(--teal)}
+.achievement{display:inline-flex;align-items:center;gap:9px;margin:4px 0 11px;padding:7px 10px;border:1px solid rgba(198,146,91,.28);border-radius:5px;color:#d7ad7d;background:rgba(149,103,57,.08);font-size:13px;line-height:1.55;transition:color .2s ease,border-color .2s ease,background .2s ease,transform .2s ease}
+.achievement svg{flex:0 0 18px;color:#c99661;transition:transform .25s ease}
+.achievement:hover,.achievement:focus-visible{color:#e8c79e;border-color:rgba(215,173,125,.52);background:rgba(149,103,57,.13);transform:translateY(-1px)}
+.achievement:hover svg,.achievement:focus-visible svg{transform:rotate(-7deg)}
+.game-site{display:inline-flex;align-items:center;gap:5px;margin:0 0 12px}
+.game-site svg{flex:0 0 auto;transition:transform .2s ease}
+.game-site:hover svg{transform:translate(2px,-2px)}
 .channels a:nth-child(2) {order:3;margin-inline-start:22px}
 .channels a:nth-child(2) bdi,.source {font-size:14px;color:#afbdd2}
 .copy-status {position:absolute;top:100%;font-size:13px}

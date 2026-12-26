@@ -6,6 +6,7 @@
   const clone = (selector) => $(selector).content.cloneNode(true)
   const rtl = document.documentElement.dir === 'rtl'
   const language = document.documentElement.lang
+  try { localStorage.setItem('portfolio-language', language === 'fa' ? 'fa' : 'en') } catch {}
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)')
   const processorURL = new URL('processor.js', document.currentScript.src).href
   const digits = (value) => (rtl ? String(value).replace(/[0-9]/g, (n) => '۰۱۲۳۴۵۶۷۸۹'[n]) : String(value))

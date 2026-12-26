@@ -1,43 +1,48 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="fa" dir="rtl">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      try {
+        if (location.pathname === '/' && localStorage.getItem('portfolio-language') === 'en') {
+          location.replace('/en/' + location.search + location.hash)
+        }
+      } catch {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#070e19" />
     <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
 
-    <title>Milad Moghadam | Electrical Engineering, Web &amp; Game Development</title>
-    <meta name="description" content="I’m Milad Moghadam, an electrical engineering student at Shiraz University. Explore my WordPress stores, Unity puzzle game The Last Night, and resume." />
-    <meta name="author" content="Milad Moghadam" />
+    <title>میلاد مقدم | مهندسی برق، توسعه وب و بازی‌سازی</title>
+    <meta name="description" content="میلاد مقدم، دانشجوی مهندسی برق دانشگاه شیراز. نمونه‌کارهای توسعه وب با وردپرس و ووکامرس، بازی معمایی آخرین شب با یونیتی و رزومه‌ام را ببینید." />
+    <meta name="author" content="میلاد مقدم" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
-    <meta name="google-site-verification" content="sEVPS9yB0hCvL2ZLAN2jNmGmKXz42vIIa05caRVJcG0" />
+    
     <link rel="canonical" href="https://milad-moghadam.ir/" />
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
-    <link rel="alternate" hreflang="en" href="https://milad-moghadam.ir/" />
+    <link rel="alternate" hreflang="en" href="https://milad-moghadam.ir/en/" />
     <link rel="alternate" hreflang="fa" href="https://milad-moghadam.ir/fa/" />
     <link rel="alternate" hreflang="x-default" href="https://milad-moghadam.ir/" />
     <meta property="og:type" content="profile" />
-    <meta property="og:site_name" content="Milad Moghadam" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:locale:alternate" content="fa_IR" />
-    <meta property="og:title" content="Milad Moghadam | Electrical Engineering, Web &amp; Game Development" />
-    <meta property="og:description" content="I’m Milad Moghadam, an electrical engineering student at Shiraz University. Explore my WordPress stores, Unity puzzle game The Last Night, and resume." />
+    <meta property="og:site_name" content="میلاد مقدم" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="میلاد مقدم | مهندسی برق، توسعه وب و بازی‌سازی" />
+    <meta property="og:description" content="میلاد مقدم، دانشجوی مهندسی برق دانشگاه شیراز. نمونه‌کارهای توسعه وب با وردپرس و ووکامرس، بازی معمایی آخرین شب با یونیتی و رزومه‌ام را ببینید." />
     <meta property="og:url" content="https://milad-moghadam.ir/" />
-    <meta property="og:image" content="https://milad-moghadam.ir/assets/milad-moghadam-en.jpg" />
-    <meta property="og:image:alt" content="Milad Moghadam’s electrical engineering portfolio with an illuminated EA processor" />
+    <meta property="og:image" content="https://milad-moghadam.ir/assets/milad-moghadam-fa.jpg" />
+    <meta property="og:image:alt" content="میلاد مقدم، دانشجوی مهندسی برق، در کنار مدل سه‌بعدی پردازنده" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Milad Moghadam | Electrical Engineering, Web &amp; Game Development" />
-    <meta name="twitter:description" content="I’m Milad Moghadam, an electrical engineering student at Shiraz University. Explore my WordPress stores, Unity puzzle game The Last Night, and resume." />
-    <meta name="twitter:image" content="https://milad-moghadam.ir/assets/milad-moghadam-en.jpg" />
-    <meta name="twitter:image:alt" content="Milad Moghadam’s electrical engineering portfolio with an illuminated EA processor" />
-    <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="twitter:title" content="میلاد مقدم | مهندسی برق، توسعه وب و بازی‌سازی" />
+    <meta name="twitter:description" content="میلاد مقدم، دانشجوی مهندسی برق دانشگاه شیراز. نمونه‌کارهای توسعه وب با وردپرس و ووکامرس، بازی معمایی آخرین شب با یونیتی و رزومه‌ام را ببینید." />
+    <meta name="twitter:image" content="https://milad-moghadam.ir/assets/milad-moghadam-fa.jpg" />
+    <meta name="twitter:image:alt" content="میلاد مقدم، دانشجوی مهندسی برق، در کنار مدل سه‌بعدی پردازنده" />
+    <link rel="preload" href="assets/vazirmatn.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/chip-poster.webp" as="image" fetchpriority="high" />
-    <script type="application/ld+json">
-{
+    <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -56,18 +61,18 @@
     },
     {
       "@type": "ProfilePage",
-      "@id": "https://milad-moghadam.ir/#profile",
+      "@id": "https://milad-moghadam.ir#profile",
       "url": "https://milad-moghadam.ir/",
-      "name": "Milad Moghadam | Electrical Engineering, Web & Game Development",
-      "description": "I’m Milad Moghadam, an electrical engineering student at Shiraz University. Explore my WordPress stores, Unity puzzle game The Last Night, and resume.",
-      "inLanguage": "en",
+      "name": "میلاد مقدم | مهندسی برق، توسعه وب و بازی‌سازی",
+      "description": "میلاد مقدم، دانشجوی مهندسی برق دانشگاه شیراز. نمونه‌کارهای توسعه وب با وردپرس و ووکامرس، بازی معمایی آخرین شب با یونیتی و رزومه‌ام را ببینید.",
+      "inLanguage": "fa",
       "isPartOf": {
         "@id": "https://milad-moghadam.ir/#site"
       },
       "mainEntity": {
         "@id": "https://milad-moghadam.ir/#milad"
       },
-      "image": "https://milad-moghadam.ir/assets/milad-moghadam-en.jpg",
+      "image": "https://milad-moghadam.ir/assets/milad-moghadam-fa.jpg",
       "mentions": [
         {
           "@id": "https://milad-moghadam.ir/#night"
@@ -80,18 +85,18 @@
     {
       "@type": "Person",
       "@id": "https://milad-moghadam.ir/#milad",
-      "name": "Milad Moghadam",
-      "alternateName": "میلاد مقدم",
+      "name": "میلاد مقدم",
+      "alternateName": "Milad Moghadam",
       "url": "https://milad-moghadam.ir/",
-      "jobTitle": "Electrical Engineering Student",
-      "description": "I’m Milad Moghadam, an electrical engineering student at Shiraz University. Explore my WordPress stores, Unity puzzle game The Last Night, and resume.",
+      "jobTitle": "دانشجوی مهندسی برق",
+      "description": "میلاد مقدم، دانشجوی مهندسی برق دانشگاه شیراز. نمونه‌کارهای توسعه وب با وردپرس و ووکامرس، بازی معمایی آخرین شب با یونیتی و رزومه‌ام را ببینید.",
       "affiliation": {
         "@type": "CollegeOrUniversity",
-        "name": "Shiraz University"
+        "name": "دانشگاه شیراز"
       },
       "knowsAbout": [
-        "Electrical engineering",
-        "Web development",
+        "مهندسی برق",
+        "توسعه وب",
         "WordPress",
         "WooCommerce",
         "Unity",
@@ -106,12 +111,12 @@
     {
       "@type": "VideoGame",
       "@id": "https://milad-moghadam.ir/#night",
-      "name": "The Last Night",
+      "name": "آخرین شب",
       "author": {
         "@id": "https://milad-moghadam.ir/#milad"
       },
       "gamePlatform": "Windows",
-      "genre": "Puzzle",
+      "genre": "معمایی",
       "url": "https://milad-moghadam.ir/#projects/the-last-night",
       "image": "https://milad-moghadam.ir/projects/the-last-night-yalda.webp",
       "inLanguage": [
@@ -122,7 +127,7 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://milad-moghadam.ir/#portfolio-code",
-      "name": "Milad Moghadam — Portfolio source code",
+      "name": "میلاد مقدم — کد این وب‌سایت",
       "codeRepository": "https://github.com/milad-moghadam/mywebsite",
       "programmingLanguage": [
         "HTML",
@@ -134,40 +139,39 @@
       }
     }
   ]
-}
-    </script>
+}</script>
     <link rel="stylesheet" href="assets/style.css" />
     <script defer src="assets/script.js"></script>
   </head>
   <body>
-    <a href="#main" class="skip">Skip to content</a>
+    <a href="#main" class="skip">پرش به محتوای اصلی</a>
     <div class="spot" aria-hidden="true"></div>
 
     <!-- Main navigation -->
     <header>
       <div class="shell bar">
-        <a href="#home" aria-label="Milad Moghadam — Home" aria-current="location" class="logo">
+        <a href="#home" aria-label="میلاد مقدم — خانه" aria-current="location" class="logo">
           <img src="assets/mark.svg" alt="" width="58" height="40" />
         </a>
         <button
           class="hamburger"
           aria-controls="navigation"
           aria-expanded="false"
-          aria-label="Open navigation"
-          data-close="Close navigation"
+          aria-label="باز کردن منو"
+          data-close="بستن منو"
         >
           <svg class="lucide lucide-menu" width="24" height="24" aria-hidden="true"><use href="#icon-menu"></use></svg>
           <svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg>
         </button>
-        <nav id="navigation" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#resume">Resume</a>
-          <a href="#contact">Contact</a>
+        <nav id="navigation" aria-label="منوی اصلی">
+          <a href="#about">دربارهٔ من</a>
+          <a href="#experience">سوابق</a>
+          <a href="#projects">پروژه‌ها</a>
+          <a href="#skills">مهارت‌ها</a>
+          <a href="#resume">رزومه</a>
+          <a href="#contact">ارتباط</a>
         </nav>
-        <a class="language" lang="fa" hreflang="fa" href="fa/index.html" aria-label="نمایش به فارسی"><svg class="lucide lucide-earth lucide-globe-2" width="17" height="17" aria-hidden="true"><use href="#icon-earth"></use></svg><span>فارسی</span></a>
+        <a class="language" lang="en" hreflang="en" data-language="en" href="/en/" aria-label="View in English"><svg class="lucide lucide-earth lucide-globe-2" width="17" height="17" aria-hidden="true"><use href="#icon-earth"></use></svg><span>English</span></a>
       </div>
     </header>
     <main id="main" tabindex="-1">
@@ -175,20 +179,20 @@
       <!-- Introduction -->
       <section class="hero shell" id="home" aria-labelledby="identity">
         <div class="intro">
-          <p class="greeting">Hello, I’m</p>
-          <h1 id="identity" class="long-name">Milad Moghadam<span aria-hidden="true">.</span></h1>
-          <p class="title">Electrical Engineering Student</p>
+          <p class="greeting">سلام، خوش آمدید</p>
+          <h1 id="identity">میلاد مقدم<span aria-hidden="true">.</span></h1>
+          <p class="title">دانشجوی مهندسی برق</p>
           <p class="summary">
-            I’m in my third semester at Shiraz University. Alongside my studies, I build websites and games.
+            ترم سوم را در دانشگاه شیراز می‌گذرانم. کنار درس، وب‌سایت می‌سازم و بازی طراحی می‌کنم.
           </p>
           <div class="actions">
             <a class="action primary" href="#projects">
-              View my work
+              مشاهدهٔ پروژه‌ها
               <svg class="lucide lucide-arrow-down" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
             </a>
-            <a class="action secondary" href="resume.pdf" download>
+            <a class="action secondary" href="resume-fa.pdf" download>
               <svg class="lucide lucide-download" width="18" height="18" aria-hidden="true"><use href="#icon-download"></use></svg>
-              Download resume
+              دانلود رزومه
             </a>
           </div>
         </div>
@@ -198,54 +202,55 @@
           <button
             class="electric"
             type="button"
-            aria-label="Explore layers"
+            aria-label="کاوش در لایه‌ها"
             aria-expanded="false"
             aria-controls="chip-guide"
             aria-describedby="chip-description rotate-help"
-            data-choose="Choose a layer on the EA processor, or press to cycle through them"
+            data-choose="یکی از لایه‌های پردازنده را انتخاب کنید یا با فشردن این دکمه به لایهٔ بعدی بروید"
           >
             <span class="chip-view" aria-hidden="true"><canvas class="chip"></canvas></span>
             <span class="inspect-prompt" aria-hidden="true">
               <svg class="lucide lucide-layers lucide-layers-3" width="17" height="17" aria-hidden="true"><use href="#icon-layers"></use></svg>
-              Explore layers
+              کاوش در لایه‌ها
               <svg class="lucide lucide-chevron-right" width="14" height="14" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
             </span>
           </button>
-          <span class="sr-only" id="chip-description">Interactive EA processor.</span>
+          <span class="sr-only" id="chip-description">مدل تعاملی پردازندهٔ EA.</span>
           <span class="sr-only" id="rotate-help">
-            Drag or use the arrow keys to rotate. Press Home to reset the view.
+            برای چرخاندن تراشه، آن را بکشید یا از کلیدهای جهت‌نما استفاده کنید. کلید Home نما را به حالت اول
+            برمی‌گرداند.
           </span>
           <div id="chip-guide" hidden>
-            <button type="button" class="chip-close" aria-label="Reassemble the chip"><svg class="lucide lucide-x" width="19" height="19" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+            <button type="button" class="chip-close" aria-label="بستن نمای لایه‌ها"><svg class="lucide lucide-x" width="19" height="19" aria-hidden="true"><use href="#icon-x"></use></svg></button>
             <div class="chip-notes">
-              <div class="chip-layers" role="group" aria-label="Processor layers">
+              <div class="chip-layers" role="group" aria-label="لایه‌های پردازنده">
                 <button
                   type="button"
                   aria-pressed="false"
-                  data-note="The metal lid spreads heat from the silicon across a larger surface."
+                  data-note="درپوش فلزی گرمای تراشهٔ سیلیکونی را در سطح بزرگ‌تری پخش می‌کند."
                 >
-                  Heat spreader
+                  پخش‌کنندهٔ گرما
                 </button>
                 <button
                   type="button"
                   aria-pressed="false"
-                  data-note="Tiny transistors switch on and off to process signals and run code."
+                  data-note="ترانزیستورهای روی تراشه سیگنال‌ها را پردازش و دستورها را اجرا می‌کنند."
                 >
-                  Silicon die
+                  تراشهٔ سیلیکونی
                 </button>
                 <button
                   type="button"
                   aria-pressed="false"
-                  data-note="Copper traces carry power and signals between the chip and other components."
+                  data-note="مسیرهای مسی، توان و سیگنال را بین تراشه و قطعات دیگر منتقل می‌کنند."
                 >
-                  Circuit board
+                  برد مدار چاپی
                 </button>
               </div>
               <p role="status" aria-atomic="true"></p>
             </div>
           </div>
         </div>
-        <button class="sound" aria-pressed="false" data-on="Sound on">
+        <button class="sound" aria-pressed="false" data-on="صدا روشن">
           <span class="bars" aria-hidden="true">
             <i style="height: 6px; animation-delay: 0s"></i>
             <i style="height: 14px; animation-delay: -0.17s"></i>
@@ -254,40 +259,39 @@
             <i style="height: 16px; animation-delay: -0.68s"></i>
             <i style="height: 6px; animation-delay: -0.85s"></i>
           </span>
-          <span class="sound-label">Sound off</span>
+          <span class="sound-label">صدا خاموش</span>
         </button>
         <a
           href="projects/the-last-night.mp4"
           class="game-shortcut"
-          aria-label="Watch gameplay · The Last Night"
+          aria-label="تماشای بازی · آخرین شب"
           aria-haspopup="dialog"
           data-preview="the-last-night"
         >
           <svg class="lucide lucide-play" width="14" height="14" aria-hidden="true"><use href="#icon-play"></use></svg>
-          <span>The Last Night</span>
+          <span>آخرین شب</span>
         </a>
-        <div class="profiles hero-profiles" role="group" aria-label="Contact"><a href="https://t.me/milad55577" target="_blank" rel="noopener noreferrer" title="Telegram · @milad55577" aria-label="Telegram · @milad55577"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+        <div class="profiles hero-profiles" role="group" aria-label="ارتباط"><a href="https://t.me/milad55577" target="_blank" rel="noopener noreferrer" title="Telegram · @milad55577" aria-label="Telegram · @milad55577"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
           <a href="https://github.com/milad-moghadam" target="_blank" rel="noopener noreferrer" title="GitHub · @milad-moghadam" aria-label="GitHub · @milad-moghadam"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
-        <a class="scroll" href="#about" aria-label="Scroll to explore"><svg class="lucide lucide-arrow-down" width="20" height="20" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></a>
+        <a class="scroll" href="#about" aria-label="پایین‌تر بروید"><svg class="lucide lucide-arrow-down" width="20" height="20" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></a>
       </section>
       <div class="content">
 
         <!-- About -->
         <section id="about" class="chapter reveal" aria-labelledby="about-heading">
           <h2 id="about-heading" tabindex="-1">
-            <span aria-hidden="true">01</span>
-            About me
+            <span aria-hidden="true">۰۱</span>
+            دربارهٔ من
           </h2>
           <div class="bio">
             <div>
-              <p>I study electrical engineering at Shiraz University. My interests span electronics and programming. I use Unity and C# to build games and WordPress and WooCommerce to build online stores.</p>
+              <p>در دانشگاه شیراز مهندسی برق می‌خوانم. به الکترونیک و برنامه‌نویسی علاقه دارم و برای ساخت بازی از یونیتی و سی‌شارپ و برای ساخت فروشگاه از وردپرس و ووکامرس استفاده می‌کنم.</p>
               <p>
-                I build websites with my friend Arash. We’ve worked on everything from a shoe shop in Shiraz
-                to a computer parts store where the price filter understands Persian and English digits.
+                با دوستم آرش وب‌سایت می‌سازم.
               </p>
               <p>
-                My game, The Last Night, takes place at a grandmother’s house on Yalda Night. I turned the
-                patterns in her stained glass, tiles and rug into puzzles you can solve before sunrise.
+                بازی‌ام «آخرین شب» از یک شب یلدا در خانهٔ مادربزرگ شروع می‌شود. از نقش فرش، کاشی‌های حیاط و
+                شیشه‌های رنگی ارسی معماهایی ساخته‌ام که تا طلوع آفتاب همراه بازیکن‌اند.
               </p>
             </div>
             <svg class="trace-art" viewBox="0 0 310 230" aria-hidden="true">
@@ -397,45 +401,42 @@
         <!-- Experience and education -->
         <section id="experience" class="chapter reveal" aria-labelledby="experience-heading">
           <h2 id="experience-heading" tabindex="-1">
-            <span aria-hidden="true">02</span>
-            Experience &amp; education
+            <span aria-hidden="true">۰۲</span>
+            سوابق کاری و تحصیلی
           </h2>
           <ol class="timeline">
             <li>
               <div class="period">
-                <span class="eyebrow">Education</span>
-                Semester 3
+                <span class="eyebrow">تحصیلات</span>
+                ترم سوم
               </div>
               <div>
                 <h3>
-                  Electrical Engineering
-                  <span>· Shiraz University</span>
+                  مهندسی برق
+                  <span>· دانشگاه شیراز</span>
                 </h3>
-                <p>
-                  I’m in my third semester, studying electrical engineering alongside my web and game
-                  projects.
-                </p>
+                <p>دانشجوی ترم سوم مهندسی برق هستم و در کنار درس، روی پروژه‌های وب و ساخت بازی کار می‌کنم.</p>
               </div>
             </li>
             <li>
               <div class="period">
-                <span class="eyebrow">Web development</span>
-                Five websites
+                <span class="eyebrow">توسعهٔ وب</span>
+                پنج وب‌سایت
               </div>
               <div>
                 <h3>
-                  Web developer
+                  توسعه‌دهندهٔ وب
                   <span>
-                    · with
+                    · با همکاری
                     <a class="collaborator" href="https://arashfooladi.ir/" target="_blank" rel="noreferrer">
-                      Arash Fooladi
+                      آرش فولادی
                       <svg class="lucide lucide-arrow-up-right" width="15" height="15" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                     </a>
                   </span>
                 </h3>
                 <p>
-                  We built stores for shoes, clothing, computer parts and pharmacy products. We also updated
-                  the navigation and physician directory for Sepehr Clinic.
+                  برای فروش کیف و کفش، پوشاک، قطعات کامپیوتر و محصولات داروخانه چهار فروشگاه اینترنتی ساختیم.
+                  منوها و فهرست پزشکان کلینیک سپهر را هم بهبود دادیم.
                 </p>
                 <ul class="tags">
                   <li dir="auto">WordPress</li>
@@ -446,17 +447,16 @@
             </li>
             <li>
               <div class="period">
-                <span class="eyebrow">Game development</span>
-                Personal project
+                <span class="eyebrow">بازی‌سازی</span>
+                پروژهٔ شخصی
               </div>
               <div>
                 <h3>
-                  Game creator
-                  <span>· The Last Night</span>
+                  سازندهٔ بازی
+                  <span>· آخرین شب</span>
                 </h3>
                 <p>
-                  I made a short Windows puzzle game inspired by Yalda Night, with Persian and English
-                  subtitles.
+                  یک بازی معمایی کوتاه با الهام از شب یلدا برای ویندوز ساختم که زیرنویس فارسی و انگلیسی دارد.
                 </p>
                 <ul class="tags">
                   <li dir="auto">Unity</li>
@@ -471,8 +471,8 @@
         <!-- Selected projects -->
         <section id="projects" class="chapter reveal" aria-labelledby="projects-heading">
           <h2 id="projects-heading" tabindex="-1">
-            <span aria-hidden="true">03</span>
-            Selected projects
+            <span aria-hidden="true">۰۳</span>
+            پروژه‌های منتخب
           </h2>
 
           <!-- The Last Night · gameplay and Windows download -->
@@ -483,51 +483,53 @@
               aria-haspopup="dialog"
               data-preview="the-last-night"
             >
-              <img width="1120" height="630" srcset="assets/the-last-night-yalda-preview.webp 1x" src="projects/the-last-night-yalda.webp" alt="The Yalda table in The Last Night" loading="lazy" decoding="async" />
+              <img width="1120" height="630" srcset="assets/the-last-night-yalda-preview.webp 1x" src="projects/the-last-night-yalda.webp" alt="سفرهٔ شب یلدا در بازی آخرین شب" loading="lazy" decoding="async" />
               <span class="watch">
                 <span class="play-icon"><svg class="lucide lucide-play" width="17" height="17" aria-hidden="true"><use href="#icon-play"></use></svg></span>
-                Watch gameplay
-                <bdi dir="ltr">0:30</bdi>
-                <span class="sr-only">· The Last Night</span>
+                تماشای بازی
+                <bdi dir="ltr">۰:۳۰</bdi>
+                <span class="sr-only">· آخرین شب</span>
               </span>
             </a>
             <div>
               <div class="eyebrow">
                 <svg class="lucide lucide-gamepad-2" width="19" height="19" aria-hidden="true"><use href="#icon-gamepad-2"></use></svg>
-                Narrative puzzle game
+                بازی داستانی و معمایی
               </div>
               <h3>
                 <a href="projects/the-last-night.mp4" aria-haspopup="dialog" data-preview="the-last-night">
-                  The Last Night
+                  آخرین شب
                   <svg class="lucide lucide-arrow-up-right" width="21" height="21" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                 </a>
               </h3>
               <p>
-                Spend Yalda Night at Grandma’s house. Read a poem by Hafez, turn the courtyard tiles and guide
-                the light through a stained-glass window before dawn.
+                شب یلدا را در خانهٔ مادربزرگ بگذرانید، فال حافظ بگیرید، کاشی‌های حیاط را بچرخانید و پیش از
+                سپیده‌دم نور را از شیشه‌های رنگی ارسی عبور دهید.
               </p>
+              <div class="achievement" tabindex="0"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5.2"/><path d="m8.3 12.1-1 8 4.7-2.6 4.7 2.6-1-8M9.8 8l1.5 1.5L14.5 6"/></svg><span>کسب مقام سوم در بخش بازی‌های رایانه‌ای هکاتون سیگپ ۲۰۲۷</span></div>
+              <a class="source game-site" href="https://bamfa.ir/the-last-night/" target="_blank" rel="noopener noreferrer">مشاهده بازی<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg></a>
               <ul class="tags">
                 <li dir="auto">Unity</li>
                 <li dir="auto">C#</li>
                 <li dir="auto">Blender</li>
               </ul>
               <div class="project-links">
-                <div class="download-game"><a class="download-button" href="https://github.com/milad-moghadam/The-Last-Night/releases/download/v0.6.0/The-Last-Night-Windows-x64.zip" target="_blank" rel="noopener noreferrer"><svg class="lucide lucide-download" width="17" height="17" aria-hidden="true"><use href="#icon-download"></use></svg>Download game</a><span>Windows 64-bit · 55.8 MB · ZIP</span></div><a class="source" href="https://bamfa.ir/the-last-night/" target="_blank" rel="noopener noreferrer">View Game ↗</a><a class="source" href="https://github.com/milad-moghadam/The-Last-Night" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <div class="download-game"><a class="download-button" href="https://github.com/milad-moghadam/The-Last-Night/releases/download/v0.6.0/The-Last-Night-Windows-x64.zip" target="_blank" rel="noopener noreferrer"><svg class="lucide lucide-download" width="17" height="17" aria-hidden="true"><use href="#icon-download"></use></svg>دانلود بازی</a><span>Windows 64-bit · 55.8 MB · ZIP</span></div><a class="source" href="https://github.com/milad-moghadam/The-Last-Night" target="_blank" rel="noopener noreferrer">گیت‌هاب ↗</a>
               </div>
             </div>
           </article>
           <div class="web-work">
-            <h3>Website collaborations</h3>
+            <h3>پروژه‌های مشترک وب</h3>
             <p>
-              Four new stores and one clinic website update with
+              ساخت چهار فروشگاه و بهبود سایت یک کلینیک با همکاری
               <a class="collaborator" href="https://arashfooladi.ir/" target="_blank" rel="noreferrer">
-                Arash Fooladi
+                آرش فولادی
                 <svg class="lucide lucide-arrow-up-right" width="15" height="15" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
               </a>
             </p>
             <div class="site-viewer">
-              <div class="site-list" role="group" aria-label="Choose a website to preview"></div>
-              <div id="site-preview" aria-live="polite" aria-atomic="true" data-label="Screenshots"></div>
+              <div class="site-list" role="group" aria-label="انتخاب وب‌سایت برای پیش‌نمایش"></div>
+              <div id="site-preview" aria-live="polite" aria-atomic="true" data-label="تصاویر سایت"></div>
             </div>
 
             <!-- Website projects · duplicate an article to add a site. Each data-preview value must be unique. -->
@@ -539,29 +541,29 @@
                   aria-haspopup="dialog"
                   data-preview="gandi-shiraz"
                   data-mobile="projects/gandishiraz-mobile.jpg"
-                  data-credit="Built with"
+                  data-credit="ساخت با همکاری"
                   data-tools="WordPress, WooCommerce"
                 >
                   <img width="1440" height="900" srcset="assets/gandishiraz-preview.webp 1x"
-                    alt="Gandi Shiraz storefront with a black heel and a row of bags and shoes"
+                    alt="صفحهٔ اصلی گاندی شیراز با عکس کفش مشکی و دسته‌بندی کیف و کفش"
                     src="projects/gandishiraz.jpg"
                     loading="lazy"
                     decoding="async"
-                    data-alt="Gandi Shiraz storefront with a black heel and a row of bags and shoes"
+                    data-alt="صفحهٔ اصلی گاندی شیراز با عکس کفش مشکی و دسته‌بندی کیف و کفش"
                   />
                   <span>
-                    <strong>Gandi Shiraz</strong>
-                    <small>Shoes &amp; bags</small>
+                    <strong>گاندی شیراز</strong>
+                    <small>فروشگاه کیف و کفش</small>
                   </span>
                   <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
                 </a>
                 <div class="static-links">
                   <p>
-                    A storefront for a Shiraz shoe and handbag shop. Shoppers can search the collection and
-                    check sizes and colors on each product page.
+                    در فروشگاه اینترنتی گاندی شیراز می‌توان بین مدل‌های کیف و کفش جست‌وجو کرد و رنگ‌ها و
+                    اندازه‌های موجود را کنار عکس هر محصول دید.
                   </p>
                   <a class="text-link" href="https://gandishiraz.ir/" target="_blank" rel="noreferrer">
-                    Visit site
+                    مشاهدهٔ سایت
                     <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                   </a>
                 </div>
@@ -573,29 +575,29 @@
                   aria-haspopup="dialog"
                   data-preview="daruham"
                   data-mobile="projects/daruham-mobile.jpg"
-                  data-credit="Built with"
+                  data-credit="ساخت با همکاری"
                   data-tools="WordPress, WooCommerce"
                 >
                   <img width="1440" height="900" srcset="assets/daruham-preview.webp 1x"
-                    alt="Daruham pharmacy homepage with product categories and appointment and prescription links"
+                    alt="صفحهٔ داروخانهٔ داروهام با دسته‌بندی محصولات و گزینه‌های رزرو نوبت و ارسال نسخه"
                     src="projects/daruham.jpg"
                     loading="lazy"
                     decoding="async"
-                    data-alt="Daruham pharmacy homepage with product categories and appointment and prescription links"
+                    data-alt="صفحهٔ داروخانهٔ داروهام با دسته‌بندی محصولات و گزینه‌های رزرو نوبت و ارسال نسخه"
                   />
                   <span>
-                    <strong>Daruham</strong>
-                    <small>Online pharmacy</small>
+                    <strong>داروهام</strong>
+                    <small>داروخانهٔ آنلاین</small>
                   </span>
                   <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
                 </a>
                 <div class="static-links">
                   <p>
-                    An online pharmacy that brings product search, prescription uploads and appointment
-                    booking together on one Persian-language site.
+                    در سایت داروهام، کاربران در کنار خرید محصولات سلامت و زیبایی می‌توانند نسخهٔ خود را برای
+                    داروخانه بفرستند و نوبت پزشک بگیرند.
                   </p>
                   <a class="text-link" href="https://daruham.com/" target="_blank" rel="noreferrer">
-                    Visit site
+                    مشاهدهٔ سایت
                     <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                   </a>
                 </div>
@@ -607,27 +609,27 @@
                   aria-haspopup="dialog"
                   data-preview="computer-melli"
                   data-mobile="projects/computermelli-mobile.webp"
-                  data-credit="Built with"
+                  data-credit="ساخت با همکاری"
                   data-tools="WordPress, WooCommerce"
                   data-original="https://computermelli.com/"
                 >
                   <img width="1440" height="960" srcset="assets/computermelli-preview.webp 1x"
-                    alt="Computer Melli hardware store showing a gaming PC, component categories and a featured offer"
+                    alt="فروشگاه کامپیوتر ملی با تصویر رایانهٔ گیمینگ، دسته‌بندی قطعات و پیشنهاد ویژه"
                     src="projects/computermelli.webp"
                     loading="lazy"
                     decoding="async"
-                    data-alt="Computer Melli hardware store showing a gaming PC, component categories and a featured offer"
+                    data-alt="فروشگاه کامپیوتر ملی با تصویر رایانهٔ گیمینگ، دسته‌بندی قطعات و پیشنهاد ویژه"
                   />
                   <span>
-                    <strong>Computer Melli</strong>
-                    <small>Computer parts</small>
+                    <strong>کامپیوتر ملی</strong>
+                    <small>فروشگاه قطعات کامپیوتر</small>
                   </span>
                   <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
                 </a>
                 <div class="static-links">
                   <p>
-                    A PC parts store with a price filter that accepts both Persian and English digits.
-                    Shoppers can narrow the catalog before comparing specifications.
+                    کاربران فروشگاه کامپیوتر ملی می‌توانند محدودهٔ قیمت را با ارقام فارسی یا انگلیسی وارد کنند
+                    و مشخصات قطعات را پیش از خرید ببینند.
                   </p>
                   <a
                     class="text-link"
@@ -635,7 +637,7 @@
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Screenshots from Bamfa
+                    تصاویر از بامفا
                     <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                   </a>
                 </div>
@@ -647,29 +649,29 @@
                   aria-haspopup="dialog"
                   data-preview="cactoos"
                   data-mobile="projects/cactoos-shop-mobile.jpg"
-                  data-credit="Built with"
+                  data-credit="ساخت با همکاری"
                   data-tools="WordPress, WooCommerce"
                 >
                   <img width="1440" height="900" srcset="assets/cactoos-shop-preview.webp 1x"
-                    alt="Cactoos clothing store with photos of the latest collection"
+                    alt="صفحهٔ فروشگاه پوشاک کاکتوس با تصاویر تازه‌ترین مجموعه"
                     src="projects/cactoos-shop.jpg"
                     loading="lazy"
                     decoding="async"
-                    data-alt="Cactoos clothing store with photos of the latest collection"
+                    data-alt="صفحهٔ فروشگاه پوشاک کاکتوس با تصاویر تازه‌ترین مجموعه"
                   />
                   <span>
-                    <strong>Cactoos</strong>
-                    <small>Fashion retail</small>
+                    <strong>کاکتوس</strong>
+                    <small>فروشگاه پوشاک</small>
                   </span>
                   <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
                 </a>
                 <div class="static-links">
                   <p>
-                    An online clothing shop in Ahvaz. The collection pairs photos on larger screens and gives
-                    each outfit its own frame on mobile.
+                    فروشگاه آنلاین پوشاک زنانهٔ کاکتوس اهواز. عکس‌های مجموعه در دسکتاپ کنار هم قرار می‌گیرند و
+                    در موبایل هر مدل قاب جداگانه‌ای دارد.
                   </p>
                   <a class="text-link" href="https://cactoos-shop.ir/" target="_blank" rel="noreferrer">
-                    Visit site
+                    مشاهدهٔ سایت
                     <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                   </a>
                 </div>
@@ -681,29 +683,29 @@
                   aria-haspopup="dialog"
                   data-preview="sepehr-clinic"
                   data-mobile="projects/sepehrclinic-mobile.jpg"
-                  data-credit="Improved with"
+                  data-credit="بهبود با همکاری"
                   data-tools="WordPress, Elementor, CSS"
                 >
                   <img width="1440" height="900" srcset="assets/sepehrclinic-preview.webp 1x"
-                    alt="Sepehr Clinic homepage with medical specialties and links for appointments and test results"
+                    alt="صفحهٔ کلینیک سپهر با فهرست تخصص‌ها، نوبت‌دهی و جواب‌دهی آنلاین"
                     src="projects/sepehrclinic.jpg"
                     loading="lazy"
                     decoding="async"
-                    data-alt="Sepehr Clinic homepage with medical specialties and links for appointments and test results"
+                    data-alt="صفحهٔ کلینیک سپهر با فهرست تخصص‌ها، نوبت‌دهی و جواب‌دهی آنلاین"
                   />
                   <span>
-                    <strong>Sepehr Clinic</strong>
-                    <small>Website improvements</small>
+                    <strong>کلینیک سپهر</strong>
+                    <small>بهبود وب‌سایت</small>
                   </span>
                   <svg class="lucide lucide-chevron-right row-arrow" width="18" height="18" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
                 </a>
                 <div class="static-links">
                   <p>
-                    We improved the clinic’s existing WordPress site, rebuilding the header, footer and mobile
-                    navigation and updating the physician directory.
+                    وب‌سایت فعلی کلینیک سپهر را بهبود دادیم. سربرگ، پابرگ و منوی موبایل را بازسازی کردیم و
+                    فهرست پزشکان را به‌روز کردیم.
                   </p>
                   <a class="text-link" href="https://sepehrclinic.ir/" target="_blank" rel="noreferrer">
-                    Visit site
+                    مشاهدهٔ سایت
                     <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                   </a>
                 </div>
@@ -715,40 +717,40 @@
         <!-- Skills and tools -->
         <section id="skills" class="chapter reveal" aria-labelledby="skills-heading">
           <h2 id="skills-heading" tabindex="-1">
-            <span aria-hidden="true">04</span>
-            Skills &amp; tools
+            <span aria-hidden="true">۰۴</span>
+            مهارت‌ها و ابزارها
           </h2>
           <div class="skill">
             <h3>
               <svg class="lucide lucide-cpu" width="24" height="24" aria-hidden="true"><use href="#icon-cpu"></use></svg>
-              Field of study
+              رشتهٔ تحصیلی
             </h3>
             <ul>
-              <li dir="auto">Electrical engineering</li>
+              <li dir="auto">مهندسی برق</li>
             </ul>
           </div>
           <div class="skill">
             <h3>
               <svg class="lucide lucide-braces lucide-curly-braces" width="24" height="24" aria-hidden="true"><use href="#icon-braces"></use></svg>
-              Web development
+              توسعهٔ وب
             </h3>
             <ul>
               <li dir="auto">WordPress</li>
               <li dir="auto">WooCommerce</li>
               <li dir="auto">Elementor</li>
-              <li dir="auto">Responsive layouts</li>
+              <li dir="auto">طراحی واکنش‌گرا</li>
             </ul>
           </div>
           <div class="skill">
             <h3>
               <svg class="lucide lucide-gamepad-2" width="24" height="24" aria-hidden="true"><use href="#icon-gamepad-2"></use></svg>
-              Game development
+              بازی‌سازی
             </h3>
             <ul>
               <li dir="auto">Unity</li>
               <li dir="auto">C#</li>
               <li dir="auto">Blender</li>
-              <li dir="auto">Puzzle design</li>
+              <li dir="auto">طراحی معما</li>
             </ul>
           </div>
         </section>
@@ -756,51 +758,51 @@
         <!-- Résumé · PDF and page preview -->
         <section id="resume" class="chapter reveal" aria-labelledby="resume-heading">
           <h2 id="resume-heading" tabindex="-1">
-            <span aria-hidden="true">05</span>
-            Resume
+            <span aria-hidden="true">۰۵</span>
+            رزومه
           </h2>
           <div class="resume-block">
             <div>
-              <h3>Milad Moghadam</h3>
-              <p>Electrical Engineering Student</p>
+              <h3>میلاد مقدم</h3>
+              <p>دانشجوی مهندسی برق</p>
               <div class="actions">
-                <a class="action secondary" href="resume.pdf" download>
+                <a class="action secondary" href="resume-fa.pdf" download>
                   <svg class="lucide lucide-download" width="18" height="18" aria-hidden="true"><use href="#icon-download"></use></svg>
-                  Download resume
+                  دانلود رزومه
                 </a>
                 <button class="text-link">
-                  Preview PDF
+                  پیش‌نمایش رزومه
                   <svg class="lucide lucide-arrow-up-right" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
                 </button>
               </div>
             </div>
-            <button class="paper" aria-label="Resume preview">
-              <img width="1231" height="1741" src="assets/resume.png" loading="lazy" decoding="async" alt="Milad Moghadam’s resume" />
+            <button class="paper" aria-label="پیش‌نمایش رزومه">
+              <img width="1231" height="1741" src="assets/resume-fa.png" loading="lazy" decoding="async" alt="رزومهٔ میلاد مقدم" />
             </button>
           </div>
-          <dialog class="pdf-dialog" aria-label="Resume preview" data-open="Open resume">
+          <dialog class="pdf-dialog" aria-label="پیش‌نمایش رزومه" data-open="باز کردن رزومه">
             <div class="modal-top">
-              <a href="resume.pdf" target="_blank" rel="noreferrer">
-                Open PDF
+              <a href="resume-fa.pdf" target="_blank" rel="noreferrer">
+                باز کردن فایل پی‌دی‌اف
                 <svg class="lucide lucide-arrow-up-right" width="17" height="17" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
               </a>
-              <button aria-label="Close preview"><svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+              <button aria-label="بستن پیش‌نمایش"><svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg></button>
             </div>
-            <a class="pdf-image" href="resume.pdf" target="_blank" rel="noreferrer">
-              <img width="1231" height="1741" src="assets/resume.png" loading="lazy" alt="Open PDF · Milad Moghadam" />
+            <a class="pdf-image" href="resume-fa.pdf" target="_blank" rel="noreferrer">
+              <img width="1231" height="1741" src="assets/resume-fa.png" loading="lazy" alt="باز کردن فایل پی‌دی‌اف · میلاد مقدم" />
             </a>
           </dialog>
         </section>
         <section class="chapter reveal" id="contact" aria-labelledby="contact-heading">
-          <h2 id="contact-heading" tabindex="-1"><span aria-hidden="true">06</span> Get in touch</h2>
-          <p>Have a website in mind or a question about The Last Night? Message me on Telegram.</p>
+          <h2 id="contact-heading" tabindex="-1"><span aria-hidden="true">۰۶</span> ارتباط با من</h2>
+          <p>برای همکاری در طراحی وب یا صحبت دربارهٔ بازی «آخرین شب»، در تلگرام به من پیام بدهید.</p>
           <div class="channels">
-            <a href="https://t.me/milad55577" target="_blank" rel="noopener noreferrer" title="Telegram · @milad55577" aria-label="Telegram · @milad55577"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg><bdi dir="ltr">@milad55577</bdi></a>
-          <a href="https://github.com/milad-moghadam" target="_blank" rel="noopener noreferrer" title="GitHub · @milad-moghadam" aria-label="View My GitHub @milad-moghadam"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>View My GitHub</span> <bdi dir="ltr">@milad-moghadam</bdi></a>
-            <button type="button" class="copy-handle" hidden aria-label="Copy Telegram username" title="Copy Telegram username" data-done="Copied" data-manual="Select and copy"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg></button>
+            <a href="https://t.me/milad55577" target="_blank" rel="noopener noreferrer" title="Telegram · @milad55577" aria-label="Telegram · @milad55577"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg><span>ارتباط در تلگرام</span> <bdi dir="ltr">@milad55577</bdi></a>
+          <a href="https://github.com/milad-moghadam" target="_blank" rel="noopener noreferrer" title="GitHub · @milad-moghadam" aria-label="مشاهدهٔ گیت‌هاب من @milad-moghadam"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>مشاهده گیت‌هاب</span> <bdi dir="ltr">@milad-moghadam</bdi></a>
+            <button type="button" class="copy-handle" hidden aria-label="کپی نام کاربری تلگرام" title="کپی نام کاربری تلگرام" data-done="کپی شد" data-manual="نام کاربری را کپی کنید"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg></button>
             <span class="copy-status" role="status"></span>
           </div>
-          <a class="source" href="https://github.com/milad-moghadam/mywebsite" target="_blank" rel="noopener noreferrer">Portfolio source code ↗</a>
+          <a class="source" href="https://github.com/milad-moghadam/mywebsite" target="_blank" rel="noopener noreferrer">کد این وب‌سایت در گیت‌هاب ↗</a>
         </section>
       </div>
 
@@ -808,14 +810,14 @@
       <footer class="shell">
         <small>
           ©
-          <bdi>2026</bdi>
-          Milad Moghadam
+          <bdi>۲۰۲۶</bdi>
+          میلاد مقدم
         </small>
         <div class="profiles foot-profiles"><a href="https://t.me/milad55577" target="_blank" rel="noopener noreferrer" title="Telegram · @milad55577" aria-label="Telegram · @milad55577"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
           <a href="https://github.com/milad-moghadam" target="_blank" rel="noopener noreferrer" title="GitHub · @milad-moghadam" aria-label="GitHub · @milad-moghadam"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
-        <button aria-label="Send a spark" class="spark"><svg class="lucide lucide-zap" width="19" height="19" aria-hidden="true"><use href="#icon-zap"></use></svg></button>
+        <button aria-label="ایجاد جرقه" class="spark"><svg class="lucide lucide-zap" width="19" height="19" aria-hidden="true"><use href="#icon-zap"></use></svg></button>
         <a href="#home">
-          Back to top
+          بازگشت به بالا
           <svg class="lucide lucide-arrow-up" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
         </a>
       </footer>
@@ -825,18 +827,18 @@
     <dialog class="project-dialog" aria-labelledby="project-title">
       <div class="modal-top">
         <h3 id="project-title" aria-live="polite"></h3>
-        <button aria-label="Close preview"><svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+        <button aria-label="بستن پیش‌نمایش"><svg class="lucide lucide-x" width="24" height="24" aria-hidden="true"><use href="#icon-x"></use></svg></button>
       </div>
       <div class="demo-footer">
-        <button class="copy-project text-link" data-copied="Link copied">
+        <button class="copy-project text-link" data-copied="لینک کپی شد">
           <svg class="lucide lucide-link-horizontal lucide-link-2" width="18" height="18" aria-hidden="true"><use href="#icon-link-horizontal"></use></svg>
-          <span role="status">Copy project link</span>
+          <span role="status">کپی لینک پروژه</span>
         </button>
-        <input class="manual-link" aria-label="Copy project link" dir="ltr" readonly hidden />
+        <input class="manual-link" aria-label="کپی لینک پروژه" dir="ltr" readonly hidden />
         <div class="demo-pager">
-          <button aria-label="Previous project" title="Previous project"><svg class="lucide lucide-arrow-left" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left"></use></svg></button>
+          <button aria-label="پروژهٔ قبلی" title="پروژهٔ قبلی"><svg class="lucide lucide-arrow-left" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left"></use></svg></button>
           <bdi dir="ltr"></bdi>
-          <button aria-label="Next project" title="Next project"><svg class="lucide lucide-arrow-right" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></button>
+          <button aria-label="پروژهٔ بعدی" title="پروژهٔ بعدی"><svg class="lucide lucide-arrow-right" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></button>
         </div>
       </div>
     </dialog>
@@ -862,33 +864,34 @@
           <video
             playsinline
             preload="none"
-            data-label="Gameplay"
+            data-label="ویدیوی بازی"
             poster="projects/the-last-night.webp"
-            aria-description="Azin joins her grandmother at a candlelit Yalda table under a stained-glass window."
+            aria-description="آذین کنار مادربزرگ و سفرهٔ یلدا، زیر نور شمع و پنجرهٔ ارسی"
           >
-            <track kind="captions" srclang="en" label="English" />
-            <track kind="captions" srclang="fa" label="Persian" />
+            <track kind="captions" srclang="en" label="انگلیسی" />
+            <track kind="captions" srclang="fa" label="فارسی" />
           </video>
           <button class="video-cover"></button>
         </div>
         <p role="alert" hidden>
-          Video unavailable in this player.
+          پخش ویدیو در این مرورگر ممکن نیست.
           <a class="text-link">
-            Open video
+            باز کردن ویدیو
             <svg class="lucide lucide-arrow-up-right" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
           </a>
         </p>
       </div>
       <div class="details">
-        <div class="eyebrow">Game creator</div>
+        <div class="eyebrow">سازندهٔ بازی</div>
         <p>
-          Choose Azin or Mahan and explore Grandma’s house on Yalda Night. Play offline in one sitting, about
-          nine minutes, with Persian or English subtitles.
+          در نقش آذین یا ماهان به خانهٔ مادربزرگ بروید. این بازی آفلاین با زیرنویس فارسی و انگلیسی در یک نوبت
+          حدود ۹ دقیقه‌ای به پایان می‌رسد.
         </p>
         <div class="project-links"></div>
         <div class="install-note">
-          Extract the entire ZIP, then run
-          <bdi dir="ltr">The Last Night.exe</bdi>. Keep all the extracted files together.
+          فایل ZIP را کامل استخراج کنید و فایل
+          <bdi dir="ltr">The Last Night.exe</bdi>
+          را اجرا کنید. همهٔ فایل‌ها و پوشه‌ها را کنار هم نگه دارید.
         </div>
       </div>
     </template>
@@ -897,21 +900,19 @@
     <template id="site-view">
       <div class="capture">
         <div class="capture-bar">
-          <div role="group" aria-label="Screenshot layout">
+          <div role="group" aria-label="انتخاب نمای سایت">
             <button aria-pressed="true">
               <svg class="lucide lucide-monitor" width="16" height="16" aria-hidden="true"><use href="#icon-monitor"></use></svg>
-              Desktop
+              دسکتاپ
             </button>
             <button aria-pressed="false">
               <svg class="lucide lucide-smartphone" width="16" height="16" aria-hidden="true"><use href="#icon-smartphone"></use></svg>
-              Mobile
+              موبایل
             </button>
           </div>
-          <a target="_blank" rel="noreferrer" title="Full resolution" aria-label="Full resolution">
-            <svg class="lucide lucide-expand" width="17" height="17" aria-hidden="true"><use href="#icon-expand"></use></svg>
-          </a>
+          <a target="_blank" rel="noreferrer" title="اندازهٔ اصلی" aria-label="اندازهٔ اصلی"><svg class="lucide lucide-expand" width="17" height="17" aria-hidden="true"><use href="#icon-expand"></use></svg></a>
         </div>
-        <a class="capture-image" target="_blank" rel="noreferrer" aria-label="Full resolution"></a>
+        <a class="capture-image" target="_blank" rel="noreferrer" aria-label="اندازهٔ اصلی"></a>
       </div>
       <div class="details">
         <div class="eyebrow"></div>
@@ -919,7 +920,7 @@
         <ul class="tags"></ul>
         <div class="project-links"></div>
         <div class="original-site">
-          Original domain
+          دامنهٔ اصلی
           <a target="_blank" rel="noreferrer">
             <bdi></bdi>
             <svg class="lucide lucide-arrow-up-right" width="14" height="14" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
